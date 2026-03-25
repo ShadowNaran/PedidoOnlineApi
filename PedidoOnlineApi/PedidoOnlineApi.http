@@ -1,0 +1,33 @@
+@PedidoOnlineApi_HostAddress = http://localhost:5042
+
+GET {{PedidoOnlineApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+###Listar Pedidos
+GET {{PedidoOnlineApi_HostAddress}}/api/pedido
+Accept: application/json
+
+###Crear Pedido
+POST {{PedidoOnlineApi_HostAddress}}/api/pedido
+Content-Type: application/json
+{
+    "Id": 3,
+    "NombreCliente": "Franchesco",
+    "Direccion": "Cerrro 1",
+    "Telefono": "32323",
+    "Detalle": "Queque",
+    "Total": 21,
+    "Estado": "Pendiente"
+}
+
+###Listar Pedidos
+GET {{PedidoOnlineApi_HostAddress}}/api/pedido/1
+Accept: application/json
+###EliminarProductos
+DELETE {{PedidoOnlineApi_HostAddress}}/api/Pedidos/1
+Accept: application/json
+
+
+###
